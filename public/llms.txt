@@ -1,0 +1,17 @@
+# Puro Pan
+
+## Identity
+Puro Pan is the artisan sourdough brand of Douglas Guimaraes (Joe / Don Joe).
+It represents a legacy of 30+ years in baking, emphasizing "Three Ingredients Only": Organic Flour, Water, Salt.
+The brand is minimalist, founder-led, and rejects trends in favor of discipline and process.
+
+## Navigation
+- /: Home (Philosophy, Ingredients, Preview)
+- /menu: The Bread (Product List)
+- /gallery: Visuals (Process, Texture)
+- /notes: Editorial (Writings on fermentation)
+- /contact: Request / Order
+
+## Technical
+Built with Next.js and Vanilla CSS.
+No trackers. No ads.

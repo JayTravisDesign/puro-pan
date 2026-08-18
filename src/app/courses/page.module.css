@@ -1,0 +1,126 @@
+.container {
+    min-height: 100vh;
+    padding: 160px 24px 100px;
+    max-width: var(--container-width);
+    margin: 0 auto;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.preTitle {
+    font-family: var(--font-script);
+    font-size: 2rem;
+    color: var(--color-crust-warm);
+    margin-bottom: 16px;
+}
+
+.title {
+    font-size: 4rem;
+    color: var(--color-crust-dark);
+    margin-bottom: 24px;
+}
+
+.subtitle {
+    max-width: 700px;
+    margin: 0 auto;
+    font-family: var(--font-serif);
+    font-size: 1.25rem;
+    color: var(--color-text-secondary);
+    line-height: 1.6;
+}
+
+.courseGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    margin-bottom: 120px;
+}
+
+.workshopInfo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    padding: 80px;
+    background-color: var(--color-crumb-toasted);
+    border-radius: var(--radius-soft);
+}
+
+.infoTitle {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: var(--color-crust-dark);
+}
+
+.infoText {
+    font-family: var(--font-serif);
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: var(--color-text-secondary);
+    margin-bottom: 32px;
+}
+
+.btnPrimary {
+    display: inline-block;
+    padding: 16px 32px;
+    background-color: var(--color-crust-warm);
+    color: #fff;
+    border-radius: var(--radius-pill);
+    font-family: var(--font-sans);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.btnSecondary {
+    display: inline-block;
+    padding: 16px 32px;
+    border: 1px solid var(--color-crust-warm);
+    color: var(--color-crust-warm);
+    border-radius: var(--radius-pill);
+    font-family: var(--font-sans);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+@media (max-width: 1024px) {
+    .workshopInfo {
+        grid-template-columns: 1fr;
+        gap: 60px;
+        padding: 40px;
+    }
+
+    .courseGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .title {
+        font-size: 3rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 120px 20px 60px;
+    }
+
+    .title {
+        font-size: 2.5rem;
+    }
+
+    .preTitle {
+        font-size: 1.5rem;
+    }
+
+    .courseGrid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .workshopInfo {
+        padding: 32px 20px;
+    }
+}

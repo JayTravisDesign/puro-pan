@@ -1,27 +1,38 @@
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+  /* Sourdough Palette - Deep Bronze & Copper */
+  --color-crust-dark: #3E2723;
+  /* Deepest Coffee Brown */
+  --color-crust-mocha: #7D6157;
+  /* Warm Mocha Brown (matches Mother Culture image) */
+  --color-crust-warm: #B06D44;
+  /* Rich Bronze / Copper (from logo) */
+  --color-crumb-cream: #F5EFEB;
+  /* Warm Linen / Off-White */
+  --color-crumb-toasted: #E8DCCF;
+  /* Darker Tan for accents */
+  --color-flour-dust: #FCFAF8;
+  /* Nearly white highlight */
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
+  --color-text-primary: #2C1810;
+  /* Soft Black */
+  --color-text-secondary: #5D4037;
+  /* Warm Brown Gray */
 
-html,
-body {
-  max-width: 100vw;
-  overflow-x: hidden;
-}
+  /* Spacing & Layout */
+  --spacing-unit: 8px;
+  --container-width: 1400px;
+  --header-height: 120px;
+  /* Taller for the stacked logo */
+  --radius-soft: 6px;
+  --radius-pill: 9999px;
 
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  /* Typography Scale */
+  --font-serif: var(--font-serif);
+  /* Playfair Display */
+  --font-sans: var(--font-sans);
+  /* Karla */
+  --font-script: var(--font-script);
+  /* Pinyon Script */
 }
 
 * {
@@ -30,13 +41,70 @@ body {
   margin: 0;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  background-color: var(--color-crumb-cream);
+  color: var(--color-text-primary);
+  /* Typography defaults */
+  font-family: var(--font-sans), sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.6;
+}
+
+::selection {
+  background-color: var(--color-crust-warm);
+  color: #fff;
+}
+
+::-moz-selection {
+  background-color: var(--color-crust-warm);
+  color: #fff;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-serif), serif;
+  font-weight: 400;
+  /* Artisan feel, usually lighter weights */
+  color: var(--color-crust-dark);
+  line-height: 1.2;
+}
+
 a {
   color: inherit;
   text-decoration: none;
+  transition: opacity 0.3s ease;
 }
 
-@media (prefers-color-scheme: dark) {
-  html {
-    color-scheme: dark;
-  }
+a:hover {
+  opacity: 0.7;
+}
+
+/* Utility Utilities */
+.container {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }

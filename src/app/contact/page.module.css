@@ -1,0 +1,304 @@
+.container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.splitLayout {
+    display: flex;
+    flex: 1;
+    min-height: 100vh;
+}
+
+.infoSide {
+    flex: 1;
+    background-color: var(--color-crust-dark);
+    color: var(--color-flour-dust);
+    padding: 160px 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.formSide {
+    flex: 1.2;
+    background-color: var(--color-crumb-cream);
+    padding: 160px 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow-y: auto;
+}
+
+.title {
+    font-family: var(--font-serif);
+    font-size: 3rem;
+    margin-bottom: 32px;
+    letter-spacing: -0.02em;
+}
+
+.infoSide .title {
+    color: var(--color-crumb-cream);
+}
+
+.formSide .title {
+    color: var(--color-crust-dark);
+}
+
+.text {
+    font-family: var(--font-serif);
+    font-size: 1.125rem;
+    line-height: 1.7;
+    margin-bottom: 48px;
+    max-width: 450px;
+    opacity: 0.9;
+}
+
+.contactDetails {
+    margin-top: auto;
+    font-family: var(--font-sans);
+}
+
+.hoursSection {
+    margin-bottom: 48px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.hoursTitle {
+    font-family: var(--font-serif);
+    font-size: 1.25rem;
+    color: var(--color-crumb-cream);
+    margin-bottom: 24px;
+    letter-spacing: 0.02em;
+}
+
+.hourRow {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    font-size: 0.85rem;
+    letter-spacing: 0.05em;
+    opacity: 0.8;
+}
+
+.day {
+    font-weight: 500;
+}
+
+.time {
+    color: var(--color-crust-warm);
+    font-weight: 600;
+}
+
+.location {
+    font-size: 0.9rem;
+    letter-spacing: 0.05em;
+    opacity: 0.9;
+    margin-bottom: 8px;
+    color: var(--color-crumb-cream);
+}
+
+.note {
+    font-size: 0.85rem;
+    opacity: 0.6;
+}
+
+.form {
+    max-width: 500px;
+    width: 100%;
+}
+
+.formGroup {
+    margin-bottom: 32px;
+}
+
+.label {
+    display: block;
+    font-family: var(--font-sans);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-weight: 600;
+    color: var(--color-text-secondary);
+    margin-bottom: 12px;
+}
+
+.input,
+.textarea,
+.select {
+    width: 100%;
+    padding: 16px;
+    background-color: #fff;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: var(--radius-soft);
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    color: var(--color-crust-dark);
+    transition: all 0.3s ease;
+}
+
+.input:focus,
+.textarea:focus,
+.select:focus {
+    outline: none;
+    border-color: var(--color-crust-warm);
+    box-shadow: 0 0 0 4px rgba(176, 109, 68, 0.1);
+}
+
+.textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.orderSection {
+    margin-bottom: 32px;
+    padding: 24px;
+    background-color: rgba(176, 109, 68, 0.05);
+    border-radius: var(--radius-soft);
+}
+
+.orderRow {
+    display: grid;
+    grid-template-columns: 1fr auto auto;
+    gap: 12px;
+    margin-bottom: 12px;
+    align-items: center;
+}
+
+.select {
+    flex: 1;
+}
+
+.quantityInput {
+    width: 80px;
+    padding: 16px 12px;
+    background-color: #fff;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: var(--radius-soft);
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    text-align: center;
+}
+
+.removeBtn {
+    width: 40px;
+    height: 48px;
+    background-color: transparent;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: var(--radius-soft);
+    font-size: 1.5rem;
+    color: var(--color-text-secondary);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.removeBtn:hover {
+    background-color: #fff;
+    border-color: var(--color-crust-warm);
+    color: var(--color-crust-warm);
+}
+
+.addBtn {
+    width: 100%;
+    padding: 12px;
+    background-color: transparent;
+    border: 1px dashed var(--color-crust-warm);
+    border-radius: var(--radius-soft);
+    font-family: var(--font-sans);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--color-crust-warm);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    margin-bottom: 16px;
+}
+
+.addBtn:hover {
+    background-color: rgba(176, 109, 68, 0.05);
+}
+
+.totalRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 16px;
+    border-top: 2px solid var(--color-crust-warm);
+    margin-top: 8px;
+}
+
+.totalLabel {
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-weight: 600;
+    color: var(--color-text-secondary);
+}
+
+.totalAmount {
+    font-family: var(--font-serif);
+    font-size: 2rem;
+    color: var(--color-crust-warm);
+    font-weight: 700;
+}
+
+.submitBtn {
+    margin-top: 24px;
+    padding: 16px 48px;
+    background-color: var(--color-crust-dark);
+    color: var(--color-flour-dust);
+    border: none;
+    border-radius: var(--radius-pill);
+    font-family: var(--font-sans);
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 0.15em;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+.submitBtn:hover:not(:disabled) {
+    background-color: var(--color-crust-warm);
+    transform: translateY(-2px);
+}
+
+.submitBtn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.errorText {
+    color: #c62828;
+    margin-top: 16px;
+    font-size: 0.9rem;
+    font-family: var(--font-sans);
+}
+
+@media (max-width: 1024px) {
+    .splitLayout {
+        flex-direction: column;
+    }
+
+    .infoSide,
+    .formSide {
+        padding: 100px 40px;
+        min-height: auto;
+    }
+
+    .orderRow {
+        grid-template-columns: 1fr;
+    }
+
+    .quantityInput {
+        width: 100%;
+    }
+
+    .removeBtn {
+        width: 100%;
+        height: 40px;
+    }
+}

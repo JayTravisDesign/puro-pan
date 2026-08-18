@@ -1,0 +1,247 @@
+.navHeader {
+    width: 100%;
+    padding: 18px 48px;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #F5EFEB;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(176, 109, 68, 0.08);
+    transition: all 0.3s ease;
+}
+
+.brandGroup {
+    text-align: center;
+    grid-column: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.logoLink {
+    display: block;
+}
+
+.breadLogo {
+    width: auto;
+    height: 140px;
+    margin-top: -35px;
+    margin-bottom: -35px;
+    color: var(--color-crust-warm);
+    transition: transform 0.3s ease;
+}
+
+.breadLogo:hover {
+    transform: translateY(-2px);
+}
+
+.navLeft {
+    grid-column: 1;
+    display: flex;
+    gap: 32px;
+}
+
+.navRight {
+    grid-column: 3;
+    display: flex;
+    gap: 32px;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.navLink {
+    font-family: var(--font-sans);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: var(--color-text-primary);
+    opacity: 1;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    position: relative;
+    padding: 8px 0;
+}
+
+.navLink::after {
+    content: '';
+    position: absolute;
+    bottom: 4px;
+    left: 0;
+    width: 0;
+    height: 1.5px;
+    background-color: var(--color-crust-warm);
+    transition: width 0.3s ease;
+}
+
+.navLink:hover {
+    opacity: 1;
+    color: var(--color-crust-warm);
+}
+
+.navLink:hover::after {
+    width: 100%;
+}
+
+.dropdownWrapper {
+    position: relative;
+}
+
+.dropdownArrow {
+    font-size: 0.6rem;
+    transition: transform 0.2s ease;
+}
+
+.dropdownMenu {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-top: 16px;
+    background-color: #fff;
+    border: 1px solid rgba(176, 109, 68, 0.2);
+    border-radius: var(--radius-soft);
+    box-shadow: 0 8px 24px rgba(62, 39, 35, 0.1);
+    min-width: 180px;
+    padding: 8px 0;
+    animation: fadeIn 0.2s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateX(-50%) translateY(-8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0);
+    }
+}
+
+.dropdownItem {
+    display: block;
+    padding: 12px 24px;
+    font-family: var(--font-sans);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--color-text-primary);
+    transition: background-color 0.2s ease;
+}
+
+.dropdownItem:hover {
+    background-color: var(--color-crumb-toasted);
+}
+
+.orderBtn {
+    background-color: var(--color-crust-warm);
+    color: #fff;
+    padding: 10px 24px;
+    font-family: var(--font-sans);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-weight: 600;
+    border-radius: var(--radius-pill);
+    transition: all 0.3s ease;
+}
+
+.orderBtn:hover {
+    background-color: var(--color-crust-dark);
+    transform: translateY(-2px);
+}
+
+@media (max-width: 1024px) {
+    .navHeader {
+        padding: 20px 24px;
+        gap: 20px;
+    }
+
+    .navLeft,
+    .navRight {
+        gap: 16px;
+    }
+
+    .breadLogo {
+        height: 120px;
+    }
+}
+
+@media (max-width: 768px) {
+    .navHeader {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        padding: 12px 16px 16px;
+        background-color: #F5EFEB;
+    }
+
+    .brandGroup {
+        order: 1;
+        margin-bottom: 4px;
+    }
+
+    .breadLogo {
+        height: 110px;
+        margin-top: -25px;
+        margin-bottom: -25px;
+    }
+
+    .navLeft,
+    .navRight {
+        width: 100%;
+        order: 2;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 8px 24px;
+        padding: 0;
+    }
+
+    .navLeft {
+        margin-bottom: 2px;
+    }
+
+    .navLink {
+        font-size: 0.7rem;
+        padding: 4px 0;
+    }
+
+    .navLink::after {
+        display: none;
+    }
+
+    .orderBtn {
+        padding: 8px 16px;
+        font-size: 0.7rem;
+        width: auto;
+        margin-top: 4px;
+    }
+
+    .dropdownMenu {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}
+
+@media (max-width: 480px) {
+
+    .navLeft,
+    .navRight {
+        gap: 10px 16px;
+    }
+
+    .navLink {
+        font-size: 0.65rem;
+    }
+}

@@ -1,0 +1,142 @@
+.container {
+    min-height: 100vh;
+    padding: 160px 40px 100px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.flowerWrapper {
+    width: 120px;
+    margin: 0 auto 24px;
+    opacity: 0.8;
+}
+
+.flowerImage {
+    width: 100%;
+    height: auto;
+    filter: sepia(0.3) brightness(0.9);
+}
+
+.title {
+    font-family: var(--font-serif);
+    font-size: 4rem;
+    letter-spacing: -0.02em;
+    margin-bottom: 16px;
+    color: var(--color-crust-dark);
+}
+
+.subtitle {
+    font-family: var(--font-script);
+    font-size: 1.5rem;
+    color: var(--color-crust-warm);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+.item {
+    background-color: #fff;
+    border: 1px solid rgba(176, 109, 68, 0.1);
+    border-radius: var(--radius-soft);
+    overflow: hidden;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+    cursor: pointer;
+}
+
+.item:hover {
+    transform: translateY(-4px) !important;
+    box-shadow: 0 12px 40px rgba(62, 39, 35, 0.12);
+}
+
+.imagePlaceholder {
+    width: 100%;
+    background: linear-gradient(135deg, #E8DCCF 0%, #F5EFEB 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.placeholderIcon {
+    width: 40%;
+    height: 40%;
+    color: var(--color-crust-warm);
+    opacity: 0.3;
+}
+
+.caption {
+    padding: 20px;
+    font-family: var(--font-sans);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--color-text-secondary);
+    font-weight: 600;
+    text-align: center;
+}
+
+/* Masonry variations */
+.square {
+    grid-row: span 1;
+}
+
+.square .imagePlaceholder {
+    aspect-ratio: 1/1;
+}
+
+.tall {
+    grid-row: span 2;
+}
+
+.tall .imagePlaceholder {
+    aspect-ratio: 3/4;
+}
+
+.wide {
+    grid-column: span 2;
+}
+
+.wide .imagePlaceholder {
+    aspect-ratio: 16/9;
+}
+
+@media (max-width: 1024px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .wide {
+        grid-column: span 1;
+    }
+}
+
+@media (max-width: 640px) {
+    .grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .tall,
+    .wide {
+        grid-column: span 1;
+        grid-row: span 1;
+    }
+
+    .tall .imagePlaceholder,
+    .wide .imagePlaceholder {
+        aspect-ratio: 4/3;
+    }
+
+    .title {
+        font-size: 3rem;
+    }
+}
